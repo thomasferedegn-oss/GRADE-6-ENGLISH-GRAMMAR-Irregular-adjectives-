@@ -1,0 +1,1699 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grade 6 English: Irregular Comparatives & Superlatives Assessment</title>
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter & Noto Sans Ethiopic for crisp Amharic rendering -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Ethiopic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', 'Noto Sans Ethiopic', sans-serif;
+    }
+    .ethiopic {
+      font-family: 'Noto Sans Ethiopic', 'Inter', sans-serif;
+      line-height: 1.75;
+    }
+    /* Custom scrollbar for question navigator */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #f1f5f9;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #94a3b8;
+    }
+    @keyframes pulse-ring {
+      0% { transform: scale(0.95); opacity: 0.8; }
+      70% { transform: scale(1.1); opacity: 0; }
+      100% { transform: scale(0.95); opacity: 0; }
+    }
+    .speaking-ring::before {
+      content: '';
+      position: absolute;
+      inset: -4px;
+      border-radius: 9999px;
+      border: 2px solid #4f46e5;
+      animation: pulse-ring 1.5s infinite;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 min-h-screen flex flex-col selection:bg-indigo-100 selection:text-indigo-900">
+
+  <!-- Top Navigation Header -->
+  <header class="bg-white border-b border-slate-200 sticky top-0 z-30 shadow-sm">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3.5 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-indigo-600 to-violet-600 flex items-center justify-center text-white font-extrabold text-lg shadow-md">
+          G6
+        </div>
+        <div>
+          <h1 class="text-base sm:text-lg font-bold text-slate-900 leading-tight">
+            Grade 6 English Grammar Assessment
+          </h1>
+          <p class="text-xs text-slate-500 font-medium">
+            Irregular Comparatives &amp; Superlatives (60 Items)
+          </p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2 sm:gap-3">
+        <!-- Narrator Global Toggle -->
+        <button id="narratorToggleBtn" type="button" onclick="toggleNarrator()"
+          class="relative inline-flex items-center gap-2 px-3 py-1.5 rounded-full text-xs font-semibold bg-indigo-50 text-indigo-700 border border-indigo-200 hover:bg-indigo-100 transition"
+          title="Toggle British English Female Narrator">
+          <span id="narratorIcon">🔊</span>
+          <span id="narratorStatusText">British Narrator: ON</span>
+        </button>
+
+        <!-- Teacher Dashboard Button -->
+        <button type="button" onclick="openTeacherDashboard()"
+          class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-semibold bg-slate-900 text-white hover:bg-slate-800 transition shadow-sm">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+          </svg>
+          Teacher Dashboard
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Container -->
+  <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-8">
+
+    <!-- ==================== VIEW 1: WELCOME & IDENTIFICATION ==================== -->
+    <section id="welcomeScreen" class="max-w-3xl mx-auto">
+      <div class="bg-white rounded-3xl shadow-xl border border-slate-200/80 overflow-hidden">
+        <!-- Hero Banner -->
+        <div class="bg-gradient-to-r from-indigo-600 via-violet-600 to-purple-700 px-6 sm:px-10 py-8 text-white">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/15 backdrop-blur-sm text-xs font-semibold tracking-wide uppercase mb-3">
+            <span>Interactive Bilingual Assessment</span>
+            <span>•</span>
+            <span>English &amp; አማርኛ</span>
+          </div>
+          <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight mb-2">
+            Comparative &amp; Superlative Degrees of Irregular Adjectives and Adverbs
+          </h2>
+          <p class="text-indigo-100 text-sm sm:text-base max-w-2xl">
+            Complete all 60 interactive questions. Receive instant, irreversible feedback, listen to our British English narrator, and read detailed explanations in both English and Amharic.
+          </p>
+        </div>
+
+        <div class="p-6 sm:p-10 space-y-6">
+          <!-- Quick Reference Grammar Cheat Sheet -->
+          <div class="bg-slate-50 rounded-2xl border border-slate-200 p-4 sm:p-5">
+            <h3 class="text-sm font-bold text-slate-800 uppercase tracking-wider mb-3 flex items-center gap-2">
+              <span class="w-2 h-2 rounded-full bg-indigo-600"></span>
+              Quick Reference: Irregular Forms
+            </h3>
+            <div class="overflow-x-auto">
+              <table class="w-full text-left text-xs sm:text-sm border-collapse">
+                <thead>
+                  <tr class="border-b border-slate-200 text-slate-500 font-semibold">
+                    <th class="py-2 pr-3">Positive (Base)</th>
+                    <th class="py-2 px-3 text-indigo-700">Comparative (2 items)</th>
+                    <th class="py-2 px-3 text-violet-700">Superlative (3+ items)</th>
+                    <th class="py-2 pl-3">Usage</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-200/70 text-slate-700">
+                  <tr><td class="py-1.5 pr-3 font-medium">good / well</td><td class="py-1.5 px-3 font-semibold text-indigo-700">better</td><td class="py-1.5 px-3 font-semibold text-violet-700">best</td><td class="py-1.5 pl-3 text-slate-500">Adjective / Adverb</td></tr>
+                  <tr><td class="py-1.5 pr-3 font-medium">bad / badly</td><td class="py-1.5 px-3 font-semibold text-indigo-700">worse</td><td class="py-1.5 px-3 font-semibold text-violet-700">worst</td><td class="py-1.5 pl-3 text-slate-500">Adjective / Adverb</td></tr>
+                  <tr><td class="py-1.5 pr-3 font-medium">many / much</td><td class="py-1.5 px-3 font-semibold text-indigo-700">more</td><td class="py-1.5 px-3 font-semibold text-violet-700">most</td><td class="py-1.5 pl-3 text-slate-500">Countable / Uncountable</td></tr>
+                  <tr><td class="py-1.5 pr-3 font-medium">little</td><td class="py-1.5 px-3 font-semibold text-indigo-700">less</td><td class="py-1.5 px-3 font-semibold text-violet-700">least</td><td class="py-1.5 pl-3 text-slate-500">Uncountable quantity</td></tr>
+                  <tr><td class="py-1.5 pr-3 font-medium">far</td><td class="py-1.5 px-3 font-semibold text-indigo-700">farther / further</td><td class="py-1.5 px-3 font-semibold text-violet-700">farthest / furthest</td><td class="py-1.5 pl-3 text-slate-500">Distance / Degree</td></tr>
+                  <tr><td class="py-1.5 pr-3 font-medium">late</td><td class="py-1.5 px-3 font-semibold text-indigo-700">later / latter</td><td class="py-1.5 px-3 font-semibold text-violet-700">latest / last</td><td class="py-1.5 pl-3 text-slate-500">Time / Order</td></tr>
+                  <tr><td class="py-1.5 pr-3 font-medium">old</td><td class="py-1.5 px-3 font-semibold text-indigo-700">older / elder</td><td class="py-1.5 px-3 font-semibold text-violet-700">oldest / eldest</td><td class="py-1.5 pl-3 text-slate-500">Age / Family order</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Student Identification Form -->
+          <div class="space-y-4">
+            <h3 class="text-base font-bold text-slate-900">Student Identification (Required to Start)</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="studentNameInput" class="block text-xs font-semibold uppercase tracking-wider text-slate-600 mb-1.5">
+                  Full Name <span class="text-rose-500">*</span>
+                </label>
+                <input id="studentNameInput" type="text" placeholder="e.g., Meron Tadesse"
+                  class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-indigo-500 focus:ring-4 focus:ring-indigo-500/15 outline-none transition text-slate-900 font-medium" />
+              </div>
+              <div>
+                <label for="studentIdInput" class="block text-xs font-semibold uppercase tracking-wider text-slate-600 mb-1.5">
+                  Student ID Number <span class="text-rose-500">*</span>
+                </label>
+                <input id="studentIdInput" type="text" placeholder="e.g., G6B-204"
+                  class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-indigo-500 focus:ring-4 focus:ring-indigo-500/15 outline-none transition text-slate-900 font-medium" />
+              </div>
+            </div>
+            <p id="idValidationError" class="hidden text-sm font-medium text-rose-600 bg-rose-50 border border-rose-200 px-4 py-2.5 rounded-xl">
+              Please enter both your Full Name and Student ID Number before starting the quiz.
+            </p>
+          </div>
+
+          <!-- Quiz Rules Notice -->
+          <div class="flex items-start gap-3 p-4 rounded-2xl bg-amber-50 border border-amber-200/80 text-amber-900 text-xs sm:text-sm">
+            <span class="text-lg">⚠️</span>
+            <div>
+              <p class="font-bold">Important Assessment Rules:</p>
+              <ul class="list-disc list-inside mt-1 space-y-0.5 text-amber-800">
+                <li>Once you select an option, your choice is <strong>locked (irreversible)</strong> and graded immediately.</li>
+                <li>You can use <strong>Back</strong>, <strong>Next</strong>, or <strong>Skip</strong> to move freely through all 60 questions.</li>
+                <li>Click <strong>Submit Assessment</strong> at the end to record your score and email results to your teacher.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Start Button -->
+          <div class="pt-2 flex justify-end">
+            <button type="button" onclick="startQuiz()"
+              class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-2xl bg-gradient-to-r from-indigo-600 to-violet-600 hover:from-indigo-700 hover:to-violet-700 text-white font-bold text-base shadow-lg shadow-indigo-500/25 transition transform active:scale-[0.99]">
+              <span>Start 60-Item Assessment</span>
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 2: ACTIVE QUIZ WORKSPACE ==================== -->
+    <section id="quizScreen" class="hidden space-y-6">
+      <!-- Top Student & Progress Status Bar -->
+      <div class="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200 shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-4">
+        <div class="flex flex-wrap items-center gap-3">
+          <div class="px-3 py-1.5 rounded-xl bg-slate-100 text-slate-700 text-xs font-semibold">
+            Student: <span id="displayStudentName" class="text-slate-900 font-bold"></span>
+          </div>
+          <div class="px-3 py-1.5 rounded-xl bg-slate-100 text-slate-700 text-xs font-semibold">
+            ID: <span id="displayStudentId" class="text-slate-900 font-bold"></span>
+          </div>
+          <div class="px-3 py-1.5 rounded-xl bg-emerald-50 text-emerald-700 border border-emerald-200 text-xs font-bold">
+            Live Score: <span id="liveScoreDisplay">0</span> / 60
+          </div>
+        </div>
+
+        <div class="flex-1 max-w-md w-full">
+          <div class="flex justify-between text-xs font-semibold text-slate-600 mb-1.5">
+            <span>Progress: <span id="answeredCountDisplay">0</span> of 60 Answered</span>
+            <span id="progressPercentDisplay">0%</span>
+          </div>
+          <div class="w-full h-2.5 bg-slate-100 rounded-full overflow-hidden">
+            <div id="progressBarFill" class="h-full bg-gradient-to-r from-indigo-600 to-violet-600 rounded-full transition-all duration-300" style="width: 0%"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+        <!-- Main Question Card (8 columns on desktop) -->
+        <div class="lg:col-span-8 bg-white rounded-3xl shadow-lg border border-slate-200/90 overflow-hidden">
+          <!-- Question Header -->
+          <div class="px-6 sm:px-8 py-4 bg-slate-50 border-b border-slate-200 flex flex-wrap items-center justify-between gap-3">
+            <div class="flex items-center gap-2.5">
+              <span id="questionBadge" class="px-3.5 py-1 rounded-full bg-indigo-600 text-white text-xs font-extrabold tracking-wide">
+                Question 1 of 60
+              </span>
+              <span id="questionCategoryTag" class="px-2.5 py-1 rounded-full bg-violet-100 text-violet-800 text-xs font-semibold">
+                good / well → better / best
+              </span>
+            </div>
+
+            <!-- Read Aloud Button (British Female Voice) -->
+            <button id="readQuestionBtn" type="button" onclick="speakCurrentQuestion()"
+              class="relative inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-indigo-200 text-indigo-700 hover:bg-indigo-50 text-xs font-bold shadow-sm transition">
+              <svg class="w-4 h-4 text-indigo-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z"></path>
+              </svg>
+              <span>Listen (British Voice)</span>
+            </button>
+          </div>
+
+          <!-- Question Body -->
+          <div class="p-6 sm:p-8 space-y-6">
+            <div>
+              <p class="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-2">
+                Select the best alternative to complete the sentence:
+              </p>
+              <h2 id="questionText" class="text-xl sm:text-2xl font-bold text-slate-900 leading-relaxed">
+                <!-- Populated dynamically -->
+              </h2>
+            </div>
+
+            <!-- Options Grid (Clickable Matching Buttons) -->
+            <div id="optionsContainer" class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+              <!-- Populated dynamically -->
+            </div>
+
+            <!-- Instant Feedback & Bilingual Explanation Box -->
+            <div id="feedbackBox" class="hidden rounded-2xl border-2 p-5 sm:p-6 space-y-4 transition-all">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <div id="feedbackBanner" class="flex items-center gap-2.5 font-extrabold text-base sm:text-lg">
+                  <!-- Correct or Incorrect Heading -->
+                </div>
+                <button type="button" onclick="speakExplanation()"
+                  class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/90 hover:bg-white text-slate-800 border border-slate-300 text-xs font-bold shadow-sm transition">
+                  <span>🔊 Read Explanation</span>
+                </button>
+              </div>
+
+              <!-- English Explanation -->
+              <div class="bg-white/90 rounded-xl p-4 border border-slate-200/80 space-y-1">
+                <div class="text-xs font-extrabold uppercase tracking-wider text-indigo-700 flex items-center gap-1.5">
+                  <span>🇬🇧 English Grammar Explanation</span>
+                </div>
+                <p id="englishExplanationText" class="text-sm text-slate-700 leading-relaxed"></p>
+              </div>
+
+              <!-- Amharic Explanation -->
+              <div class="bg-white/90 rounded-xl p-4 border border-slate-200/80 space-y-1">
+                <div class="text-xs font-extrabold uppercase tracking-wider text-emerald-700 flex items-center gap-1.5">
+                  <span>🇪🇹 የአማርኛ ማብራሪያ (Amharic Explanation)</span>
+                </div>
+                <p id="amharicExplanationText" class="ethiopic text-sm sm:text-base text-slate-800"></p>
+              </div>
+            </div>
+
+            <!-- Navigation Footer Buttons -->
+            <div class="pt-4 border-t border-slate-200 flex flex-wrap items-center justify-between gap-3">
+              <button id="prevBtn" type="button" onclick="prevQuestion()"
+                class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-slate-700 font-semibold text-sm disabled:opacity-40 disabled:pointer-events-none transition">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"></path>
+                </svg>
+                <span>Back</span>
+              </button>
+
+              <div class="flex items-center gap-2.5">
+                <button id="skipBtn" type="button" onclick="skipQuestion()"
+                  class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl border border-amber-300 bg-amber-50 hover:bg-amber-100 text-amber-800 font-semibold text-sm transition">
+                  <span>Skip / Jump Next</span>
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M13 5l7 7-7 7M5 5l7 7-7 7"></path>
+                  </svg>
+                </button>
+
+                <button id="nextBtn" type="button" onclick="nextQuestion()"
+                  class="inline-flex items-center gap-2 px-6 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-sm shadow-sm transition">
+                  <span>Next</span>
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"></path>
+                  </svg>
+                </button>
+
+                <button id="submitQuizBtn" type="button" onclick="attemptSubmitQuiz()"
+                  class="inline-flex items-center gap-2 px-6 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm shadow-md shadow-emerald-500/20 transition">
+                  <span>Submit Assessment</span>
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Question Navigator Sidebar (4 columns on desktop) -->
+        <aside class="lg:col-span-4 bg-white rounded-3xl shadow-md border border-slate-200 p-5 space-y-4">
+          <div class="flex items-center justify-between">
+            <h3 class="text-sm font-bold text-slate-900">Question Map (1–60)</h3>
+            <span class="text-xs text-slate-500">Click to jump</span>
+          </div>
+
+          <!-- Legend -->
+          <div class="grid grid-cols-2 gap-2 text-[11px] font-semibold text-slate-600 bg-slate-50 p-2.5 rounded-xl border border-slate-200/80">
+            <div class="flex items-center gap-1.5"><span class="w-3 h-3 rounded bg-indigo-600"></span> Current</div>
+            <div class="flex items-center gap-1.5"><span class="w-3 h-3 rounded bg-emerald-500"></span> Correct</div>
+            <div class="flex items-center gap-1.5"><span class="w-3 h-3 rounded bg-rose-500"></span> Incorrect</div>
+            <div class="flex items-center gap-1.5"><span class="w-3 h-3 rounded bg-slate-200"></span> Unanswered</div>
+          </div>
+
+          <!-- 60 Question Grid Buttons -->
+          <div id="questionMapGrid" class="grid grid-cols-6 sm:grid-cols-10 lg:grid-cols-6 gap-1.5 max-h-[360px] overflow-y-auto pr-1">
+            <!-- Populated dynamically -->
+          </div>
+
+          <div class="pt-2 border-t border-slate-100">
+            <button type="button" onclick="jumpToFirstUnanswered()"
+              class="w-full py-2 px-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold text-xs transition">
+              Jump to First Unanswered Question
+            </button>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 3: FINAL RESULTS & EMAIL REPORT ==================== -->
+    <section id="resultsScreen" class="hidden max-w-4xl mx-auto space-y-6">
+      <div class="bg-white rounded-3xl shadow-xl border border-slate-200 overflow-hidden">
+        <!-- Score Banner -->
+        <div class="bg-gradient-to-r from-emerald-600 via-teal-600 to-cyan-700 px-6 sm:px-10 py-8 text-white text-center">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-white/15 text-xs font-bold uppercase tracking-wider mb-3">
+            Official Assessment Report
+          </div>
+          <h2 class="text-2xl sm:text-3xl font-extrabold mb-1">
+            Well Done, <span id="resultStudentName">Student</span>!
+          </h2>
+          <p class="text-emerald-100 text-sm mb-6">
+            Student ID: <span id="resultStudentId" class="font-bold text-white"></span> • Completed on <span id="resultDate"></span>
+          </p>
+
+          <div class="grid grid-cols-3 gap-3 sm:gap-6 max-w-xl mx-auto">
+            <div class="bg-white/15 backdrop-blur-sm rounded-2xl p-4">
+              <div id="finalScoreFraction" class="text-2xl sm:text-3xl font-extrabold">0/60</div>
+              <div class="text-xs text-emerald-100 font-medium mt-1">Total Score</div>
+            </div>
+            <div class="bg-white/15 backdrop-blur-sm rounded-2xl p-4">
+              <div id="finalPercentage" class="text-2xl sm:text-3xl font-extrabold">0%</div>
+              <div class="text-xs text-emerald-100 font-medium mt-1">Percentage</div>
+            </div>
+            <div class="bg-white/15 backdrop-blur-sm rounded-2xl p-4">
+              <div id="finalGradeLetter" class="text-2xl sm:text-3xl font-extrabold">A</div>
+              <div class="text-xs text-emerald-100 font-medium mt-1">Performance</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Action Bar: Email to Teacher & Review -->
+        <div class="p-6 sm:p-8 space-y-6">
+          <div class="bg-indigo-50 border border-indigo-200 rounded-2xl p-5 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div class="space-y-1 text-center sm:text-left">
+              <h3 class="font-bold text-indigo-950 text-base">Send Official Score to Your Teacher</h3>
+              <p class="text-xs sm:text-sm text-indigo-800">
+                Click the button to send your detailed result directly to <strong class="underline">mesayferedegn2@gmail.com</strong>.
+              </p>
+            </div>
+            <div class="flex flex-wrap items-center justify-center gap-2.5 shrink-0">
+              <button type="button" onclick="sendResultsViaEmail()"
+                class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-sm shadow-md transition">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                </svg>
+                <span>Email Score to Teacher</span>
+              </button>
+              <button type="button" onclick="copyReportToClipboard()"
+                class="inline-flex items-center gap-1.5 px-4 py-3 rounded-xl bg-white border border-indigo-300 hover:bg-indigo-100 text-indigo-800 font-semibold text-sm transition">
+                <span id="copyBtnLabel">Copy Report</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Detailed Question-by-Question Review Accordion -->
+          <div class="space-y-3">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <h3 class="text-lg font-bold text-slate-900">Complete Answer Review &amp; Bilingual Explanations</h3>
+              <div class="flex gap-2">
+                <button type="button" onclick="filterReview('all')" class="px-3 py-1 rounded-lg text-xs font-semibold bg-slate-200 text-slate-800 hover:bg-slate-300">All (60)</button>
+                <button type="button" onclick="filterReview('incorrect')" class="px-3 py-1 rounded-lg text-xs font-semibold bg-rose-100 text-rose-800 hover:bg-rose-200">Missed Only</button>
+              </div>
+            </div>
+            <div id="reviewListContainer" class="space-y-3 max-h-[540px] overflow-y-auto pr-1">
+              <!-- Populated dynamically -->
+            </div>
+          </div>
+
+          <div class="pt-4 border-t border-slate-200 flex flex-wrap justify-between items-center gap-3">
+            <button type="button" onclick="openTeacherDashboard()"
+              class="px-5 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-sm font-semibold transition">
+              View Teacher Summary Dashboard
+            </button>
+            <button type="button" onclick="resetForNewStudent()"
+              class="px-5 py-2.5 rounded-xl border border-slate-300 hover:bg-slate-100 text-slate-700 text-sm font-semibold transition">
+              Start New Student Session
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== MODAL: INCOMPLETE SUBMISSION WARNING ==================== -->
+  <div id="incompleteModal" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-md w-full p-6 shadow-2xl border border-slate-200 space-y-4">
+      <div class="w-12 h-12 rounded-2xl bg-amber-100 text-amber-600 flex items-center justify-center text-2xl font-bold">
+        !
+      </div>
+      <h3 class="text-lg font-extrabold text-slate-900">Unanswered Questions Remaining</h3>
+      <p id="incompleteModalText" class="text-sm text-slate-600 leading-relaxed">
+        You still have unanswered questions. Unanswered items will be scored as 0. Would you like to go back and finish them or submit now?
+      </p>
+      <div class="flex flex-col sm:flex-row justify-end gap-2.5 pt-2">
+        <button type="button" onclick="closeIncompleteModal()"
+          class="px-4 py-2.5 rounded-xl border border-slate-300 hover:bg-slate-50 text-slate-700 font-semibold text-sm">
+          Return to Quiz
+        </button>
+        <button type="button" onclick="finalizeSubmission()"
+          class="px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm">
+          Submit Anyway
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: TEACHER RESULTS DASHBOARD ==================== -->
+  <div id="teacherDashboardModal" class="hidden fixed inset-0 z-50 bg-slate-900/65 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-4xl w-full max-h-[90vh] flex flex-col shadow-2xl border border-slate-200 overflow-hidden">
+      <div class="px-6 py-5 bg-slate-900 text-white flex items-center justify-between">
+        <div>
+          <h3 class="text-lg font-extrabold">Teacher Results &amp; Student Summary Dashboard</h3>
+          <p class="text-xs text-slate-300">Recipient Email: mesayferedegn2@gmail.com • Grade 6 English Assessment</p>
+        </div>
+        <button type="button" onclick="closeTeacherDashboard()"
+          class="w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-white font-bold">
+          ✕
+        </button>
+      </div>
+
+      <div class="p-6 overflow-y-auto space-y-5 flex-1">
+        <!-- Aggregate Stats -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+          <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200">
+            <div class="text-xs font-semibold text-slate-500 uppercase">Total Submissions</div>
+            <div id="dashTotalStudents" class="text-2xl font-extrabold text-slate-900 mt-1">0</div>
+          </div>
+          <div class="p-4 rounded-2xl bg-indigo-50 border border-indigo-200">
+            <div class="text-xs font-semibold text-indigo-600 uppercase">Class Average Score</div>
+            <div id="dashAverageScore" class="text-2xl font-extrabold text-indigo-900 mt-1">0%</div>
+          </div>
+          <div class="p-4 rounded-2xl bg-emerald-50 border border-emerald-200">
+            <div class="text-xs font-semibold text-emerald-600 uppercase">Highest Score</div>
+            <div id="dashHighestScore" class="text-2xl font-extrabold text-emerald-900 mt-1">0 / 60</div>
+          </div>
+        </div>
+
+        <!-- Student Records Table -->
+        <div class="border border-slate-200 rounded-2xl overflow-hidden">
+          <div class="overflow-x-auto">
+            <table class="w-full text-left text-sm">
+              <thead class="bg-slate-100 text-slate-700 text-xs uppercase font-bold">
+                <tr>
+                  <th class="py-3 px-4">Student Name</th>
+                  <th class="py-3 px-4">ID Number</th>
+                  <th class="py-3 px-4">Score</th>
+                  <th class="py-3 px-4">Percentage</th>
+                  <th class="py-3 px-4">Date &amp; Time</th>
+                  <th class="py-3 px-4 text-right">Action</th>
+                </tr>
+              </thead>
+              <tbody id="teacherTableBody" class="divide-y divide-slate-200 text-slate-800">
+                <!-- Populated dynamically -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <div class="px-6 py-4 bg-slate-50 border-t border-slate-200 flex flex-wrap items-center justify-between gap-3">
+        <button type="button" onclick="exportCSV()"
+          class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-white border border-slate-300 hover:bg-slate-100 text-slate-800 text-xs font-bold">
+          <span>⬇ Export Class CSV</span>
+        </button>
+        <button type="button" onclick="closeTeacherDashboard()"
+          class="px-5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold">
+          Close Dashboard
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== JAVASCRIPT APPLICATION LOGIC ==================== -->
+  <script>
+    /**
+     * COMPLETE 60-ITEM QUESTION BANK
+     * Matches every single item and answer key from the Grade 6 worksheet
+     * Includes rich, elaborated English and Amharic explanations.
+     */
+    const QUIZ_DATA = [
+      {
+        id: 1,
+        category: "good / well → better / best",
+        question: "Meron’s handwriting is ________ than her younger brother’s handwriting.",
+        options: { A: "good", B: "better", C: "best", D: "more good" },
+        correct: "B",
+        en: "We are comparing two things: Meron’s handwriting and her brother’s handwriting, signaled by the word 'than'. The irregular comparative form of the adjective 'good' is 'better' (never 'more good').",
+        am: "ሁለት ነገሮችን (የሜሮንን የእጅ ጽሑፍ እና የታናሽ ወንድሟን የእጅ ጽሑፍ) ስለምናወዳድር እና 'than' የሚል ቃል ስላለን Comparative form እንጠቀማለን። የ 'good' ትክክለኛ የማወዳደሪያ (Comparative) ቅርጽ 'better' ነው ('more good' አይባልም)።"
+      },
+      {
+        id: 2,
+        category: "good / well → better / best",
+        question: "Of all the students in Grade 6B, Dawit speaks English the ________.",
+        options: { A: "best", B: "better", C: "well", D: "most good" },
+        correct: "A",
+        en: "Dawit is being compared to all the students in Grade 6B (three or more people), and the sentence uses 'the'. Therefore, we need the irregular superlative form of the adverb 'well', which is 'best'.",
+        am: "ዳዊት ከ6ኛ B ክፍል ተማሪዎች ሁሉ ጋር (ከሦስት እና ከዚያ በላይ ሰዎች ጋር) እየተወዳደረ ነው፤ በተጨማሪም 'the' ስላለ Superlative form ያስፈልገናል። የ 'well' የበላይነት ማሳያ (Superlative) ቅርጽ 'best' ነው።"
+      },
+      {
+        id: 3,
+        category: "good / well → better / best",
+        question: "Freshly baked injera with doro wat tastes ________ than cold food.",
+        options: { A: "gooder", B: "best", C: "better", D: "more well" },
+        correct: "C",
+        en: "Freshly baked injera with doro wat is compared against cold food (two items) using 'than'. The irregular comparative of 'good' is 'better'. Forms like 'gooder' or 'more well' do not exist in standard English.",
+        am: "ትኩስ እንጀራ በዶሮ ወጥ እና ቀዝቃዛ ምግብ (ሁለት ነገሮች) በ 'than' እየተወዳደሩ ነው። የ 'good' መደበኛ ያልሆነ (Irregular) Comparative ቅርጽ 'better' ነው። 'gooder' ወይም 'more well' የሚባል ቃል የለም።"
+      },
+      {
+        id: 4,
+        category: "good / well → better / best",
+        question: "Tirunesh Dibaba ran ________ than all the other athletes in the 10,000-meter race.",
+        options: { A: "well", B: "good", C: "best", D: "better" },
+        correct: "D",
+        en: "Because the comparative conjunction 'than' follows the blank to compare Tirunesh’s running against the other athletes, we must use the comparative adverb 'better' (from 'well').",
+        am: "ከባዶው ቦታ ቀጥሎ 'than' የሚል የማወዳደሪያ ቃል ስላለ የ 'well' ተውሳከ ግስ (Adverb) Comparative ቅርጽ የሆነውን 'better' እንጠቀማለን።"
+      },
+      {
+        id: 5,
+        category: "good / well → better / best",
+        question: "Health is ________ than wealth because you cannot enjoy money when you are sick.",
+        options: { A: "better", B: "best", C: "good", D: "more better" },
+        correct: "A",
+        en: "Two concepts—health and wealth—are compared using 'than'. The correct comparative adjective is 'better'. Never use a double comparative like 'more better'.",
+        am: "ጤና እና ሀብት (ሁለት ነገሮች) በ 'than' እየተወዳደሩ ነው። ስለዚህ ትክክለኛው Comparative ቅጽል 'better' ነው። 'more better' ብሎ ሁለት ጊዜ ማወዳደር ስህተት ነው።"
+      },
+      {
+        id: 6,
+        category: "good / well → better / best",
+        question: "Which restaurant in Hawassa serves the ________ fried tilapia fish?",
+        options: { A: "better", B: "best", C: "goodest", D: "more good" },
+        correct: "B",
+        en: "This question asks which restaurant out of all restaurants in Hawassa (3+ items) is top, signaled by 'the'. The irregular superlative of 'good' is 'best'.",
+        am: "በሀዋሳ ውስጥ ካሉ ምግብ ቤቶች ሁሉ (ከብዙዎች መካከል) አንዱን ለይቶ ስለሚጠይቅና 'the' ስላለ Superlative form ያስፈልገናል። የ 'good' የበላይነት ቅርጽ 'best' ነው።"
+      },
+      {
+        id: 7,
+        category: "good / well → better / best",
+        question: "Abebe studied hard, so he performed ________ on the final exam than on the mid-exam.",
+        options: { A: "well", B: "best", C: "better", D: "good" },
+        correct: "C",
+        en: "Abebe’s performance on two exams (final exam vs. mid-exam) is compared using 'than'. The comparative form of the adverb 'well' is 'better'.",
+        am: "የአበበ የማጠቃለያ ፈተና እና የአጋማሽ ፈተና ውጤት (ሁለት ነገሮች) በ 'than' እየተወዳደሩ ነው። የ 'well' Comparative ቅርጽ 'better' ነው።"
+      },
+      {
+        id: 8,
+        category: "good / well → better / best",
+        question: "Reading storybooks every evening is the ________ way to improve your vocabulary.",
+        options: { A: "good", B: "better", C: "most well", D: "best" },
+        correct: "D",
+        en: "Out of all possible ways to improve vocabulary, reading storybooks is ranked #1, indicated by the definite article 'the'. Thus, the superlative 'best' is required.",
+        am: "የቃላት እውቀትን ከሚያሳድጉ መንገዶች ሁሉ የላቀው መሆኑን ለመግለጽ 'the' ስለተጠቀመ Superlative form የሆነውን 'best' እንመርጣለን።"
+      },
+      {
+        id: 9,
+        category: "good / well → better / best",
+        question: "Today’s weather in Addis Ababa is ________ than yesterday’s heavy rain.",
+        options: { A: "better", B: "good", C: "best", D: "well" },
+        correct: "A",
+        en: "Today’s weather is compared directly to yesterday’s weather (two days) with the word 'than'. The irregular comparative of 'good' is 'better'.",
+        am: "የዛሬው የአየር ሁኔታ ከትናንትናው ዝናብ ጋር (ሁለት ቀናት) በ 'than' እየተወዳደረ ነው። ስለዚህ የ 'good' Comparative ቅርጽ 'better' ትክክል ነው።"
+      },
+      {
+        id: 10,
+        category: "good / well → better / best",
+        question: "Selam plays the kirar ________ than anyone else in our school music club.",
+        options: { A: "best", B: "better", C: "good", D: "more well" },
+        correct: "B",
+        en: "Because 'than' is used to compare Selam’s playing with any other member’s playing, we require the comparative adverb 'better' (from 'well').",
+        am: "የሰላምን ክራር አጨዋወት ከሌሎች ጋር ለማወዳደር 'than' ስለተጠቀመ የ 'well' ተውሳከ ግስ Comparative ቅርጽ የሆነውን 'better' እንጠቀማለን።"
+      },
+      {
+        id: 11,
+        category: "good / well → better / best",
+        question: "Among the three essays, Hanan’s story about Lake Tana was judged the ________.",
+        options: { A: "better", B: "good", C: "best", D: "most good" },
+        correct: "C",
+        en: "The phrase 'Among the three essays' shows a group of three items, and 'the' precedes the blank. Superlative degree ('best') is used for three or more items.",
+        am: "'Among the three essays' (ከሦስቱ ድርሰቶች መካከል) የሚለው ሐረግ ሦስት ነገሮችን ስለሚያሳይ እና 'the' ስላለ Superlative form የሆነውን 'best' እንጠቀማለን።"
+      },
+      {
+        id: 12,
+        category: "good / well → better / best",
+        question: "Drinking clean boiled water is ________ for your health than drinking river water.",
+        options: { A: "best", B: "good", C: "well", D: "better" },
+        correct: "D",
+        en: "Two habits—drinking boiled water vs. drinking river water—are compared using 'than'. The irregular comparative adjective is 'better'.",
+        am: "ንጹህ የፈላ ውሃ መጠጣት እና የወንዝ ውሃ መጠጣት (ሁለት ነገሮች) በ 'than' እየተወዳደሩ ስለሆነ 'better' ትክክለኛው መልስ ነው።"
+      },
+      {
+        id: 13,
+        category: "bad / badly → worse / worst",
+        question: "Traffic congestion in the city center is ________ today than it was yesterday.",
+        options: { A: "worse", B: "worst", C: "badder", D: "more bad" },
+        correct: "A",
+        en: "Today’s traffic is compared to yesterday’s traffic (2 items) using 'than'. The irregular comparative form of 'bad' is 'worse' (never 'badder' or 'more bad').",
+        am: "የዛሬው የትራፊክ መጨናነቅ ከትናንትናው ጋር (ሁለት ነገሮች) በ 'than' እየተወዳደረ ነው። የ 'bad' መደበኛ ያልሆነ Comparative ቅርጽ 'worse' ነው ('badder' ወይም 'more bad' አይባልም)።"
+      },
+      {
+        id: 14,
+        category: "bad / badly → worse / worst",
+        question: "Forgetting to do your homework is bad, but cheating on an exam is the ________.",
+        options: { A: "worse", B: "worst", C: "baddest", D: "badly" },
+        correct: "B",
+        en: "Cheating on an exam is presented as the extreme lowest standard among all bad school behaviors, signaled by 'the'. The superlative of 'bad' is 'worst'.",
+        am: "በፈተና ላይ መኮረጅ ከመጥፎ ድርጊቶች ሁሉ የከፋው መሆኑን ለመግለጽ 'the' ስለተጠቀመ የ 'bad' Superlative ቅርጽ የሆነውን 'worst' እንመርጣለን።"
+      },
+      {
+        id: 15,
+        category: "bad / badly → worse / worst",
+        question: "Kebede’s cough became ________ after he walked home in the cold rain without a jacket.",
+        options: { A: "bad", B: "worst", C: "worse", D: "more badly" },
+        correct: "C",
+        en: "Kebede’s cough is being compared before and after walking in the rain (two states). Therefore, the comparative adjective 'worse' is needed.",
+        am: "የከበደ ሳል በዝናብ ከመሄዱ በፊት ከነበረው እና በኋላ ከሆነው (ሁለት ሁኔታዎች) ጋር ስለሚነጻጸር Comparative ቅርጽ የሆነውን 'worse' እንጠቀማለን።"
+      },
+      {
+        id: 16,
+        category: "bad / badly → worse / worst",
+        question: "That was the ________ football match our school team has played this entire year.",
+        options: { A: "worse", B: "bad", C: "badly", D: "worst" },
+        correct: "D",
+        en: "The match is compared to all matches played during the entire year (3+ matches), signaled by 'the'. The irregular superlative of 'bad' is 'worst'.",
+        am: "ጨዋታው ዓመቱን ሙሉ ከተደረጉ ጨዋታዎች ሁሉ (ከሦስት በላይ) ጋር ስለሚወዳደር እና 'the' ስላለ Superlative ቅርጽ የሆነውን 'worst' እንመርጣለን።"
+      },
+      {
+        id: 17,
+        category: "bad / badly → worse / worst",
+        question: "Our team played ________ in the second half than we did in the first half.",
+        options: { A: "worse", B: "worst", C: "badder", D: "bad" },
+        correct: "A",
+        en: "Two halves of the match (second half vs. first half) are compared using 'than'. The comparative adverb of 'badly' is 'worse'.",
+        am: "የጨዋታው ሁለተኛ አጋማሽ እና የመጀመሪያ አጋማሽ (ሁለት ነገሮች) በ 'than' እየተወዳደሩ ነው። የ 'badly' Comparative ቅርጽ 'worse' ነው።"
+      },
+      {
+        id: 18,
+        category: "bad / badly → worse / worst",
+        question: "Littering in the school compound is one of the ________ habits a student can have.",
+        options: { A: "worse", B: "worst", C: "most bad", D: "badly" },
+        correct: "B",
+        en: "The expression 'one of the + superlative + plural noun' requires the superlative form 'worst'.",
+        am: "'one of the...' ከሚለው ሐረግ ቀጥሎ ሁልጊዜ Superlative form ስለሚመጣ የ 'bad' የበታችነት/የከፋ ቅርጽ የሆነውን 'worst' እንጠቀማለን።"
+      },
+      {
+        id: 19,
+        category: "bad / badly → worse / worst",
+        question: "The gravel road to the village was ________ during the rainy season than in the dry season.",
+        options: { A: "worst", B: "badder", C: "worse", D: "more bad" },
+        correct: "C",
+        en: "Two seasons (rainy season vs. dry season) are compared using 'than'. The irregular comparative of 'bad' is 'worse'.",
+        am: "ሁለት ወቅቶች (ክረምት እና በጋ) በ 'than' እየተወዳደሩ ስለሆነ የ 'bad' Comparative ቅርጽ የሆነውን 'worse' እንጠቀማለን።"
+      },
+      {
+        id: 20,
+        category: "bad / badly → worse / worst",
+        question: "Of all the droughts in recent memory, the 1984 famine was the ________.",
+        options: { A: "worse", B: "bad", C: "badly", D: "worst" },
+        correct: "D",
+        en: "'Of all the droughts' compares many events (3+), and 'the' precedes the blank. The superlative 'worst' is required.",
+        am: "'Of all the droughts' (ከድርቆች ሁሉ) የሚለው ከብዙዎች መካከል መሆኑን ስለሚያሳይ እና 'the' ስላለ Superlative form የሆነውን 'worst' እንመርጣለን።"
+      },
+      {
+        id: 21,
+        category: "bad / badly → worse / worst",
+        question: "My handwriting looks ________ when I write too quickly in my notebook.",
+        options: { A: "worse", B: "worst", C: "more badly", D: "baddest" },
+        correct: "A",
+        en: "Here, fast handwriting is implicitly compared to normal-speed handwriting (two states). Thus, the comparative 'worse' is the only valid grammatical choice.",
+        am: "በፍጥነት ስንጽፍ የሚኖረው የእጅ ጽሑፍ በተረጋጋ ሁኔታ ከምንጽፈው (ሁለት ሁኔታዎች) ጋር ስለሚነጻጸር 'worse' ትክክለኛው መልስ ነው።"
+      },
+      {
+        id: 22,
+        category: "bad / badly → worse / worst",
+        question: "Losing a library book is bad, but tearing its pages is even ________.",
+        options: { A: "worst", B: "worse", C: "bad", D: "badly" },
+        correct: "B",
+        en: "Two bad actions (losing a book vs. tearing its pages) are compared, intensified by 'even'. The comparative form 'worse' is correct.",
+        am: "ሁለት መጥፎ ድርጊቶች (መጽሐፍ መጣል እና ገጾቹን መቅደድ) እየተወዳደሩ ስለሆነ እና 'even' ስላለ Comparative ቅርጽ የሆነውን 'worse' እንጠቀማለን።"
+      },
+      {
+        id: 23,
+        category: "many / much → more / most",
+        question: "Ethiopia produces ________ coffee than any other country in Africa.",
+        options: { A: "most", B: "many", C: "more", D: "much" },
+        correct: "C",
+        en: "Although Ethiopia is compared to all African countries, the structure 'than any other country' uses the comparative form. The comparative of 'much' (for uncountable 'coffee') is 'more'.",
+        am: "'than any other country' የሚለው አገላለጽ 'than' ስላለው Comparative form ያስፈልገዋል። ለማይቆጠር ስም (coffee) የ 'much' Comparative ቅርጽ 'more' ነው።"
+      },
+      {
+        id: 24,
+        category: "many / much → more / most",
+        question: "Which region in Ethiopia receives the ________ rainfall during the Kiremt season?",
+        options: { A: "more", B: "much", C: "many", D: "most" },
+        correct: "D",
+        en: "Comparing all regions in Ethiopia (3+ regions) and using 'the' requires the superlative form of 'much' (for uncountable 'rainfall'), which is 'most'.",
+        am: "በኢትዮጵያ ውስጥ ካሉ ክልሎች ሁሉ (ከሦስት በላይ) አንዱን ስለሚጠይቅ እና 'the' ስላለ የ 'much' Superlative ቅርጽ የሆነውን 'most' እንመርጣለን።"
+      },
+      {
+        id: 25,
+        category: "many / much → more / most",
+        question: "There are ________ students in Grade 6A than in Grade 6C this semester.",
+        options: { A: "more", B: "most", C: "many", D: "much" },
+        correct: "A",
+        en: "Two classes (Grade 6A and Grade 6C) are compared using 'than'. The comparative of 'many' (for countable 'students') is 'more'.",
+        am: "ሁለት ክፍሎች (6ኛ A እና 6ኛ C) በ 'than' እየተወዳደሩ ነው። ለሚቆጠር ስም (students) የ 'many' Comparative ቅርጽ 'more' ነው።"
+      },
+      {
+        id: 26,
+        category: "many / much → more / most",
+        question: "Mother put ________ sugar in my tea than in my father’s cup.",
+        options: { A: "most", B: "more", C: "many", D: "much" },
+        correct: "B",
+        en: "Two cups of tea are compared using 'than'. Since 'sugar' is uncountable, we use the comparative of 'much', which is 'more'.",
+        am: "ሁለት የሻይ ስኒዎች በ 'than' እየተወዳደሩ ስለሆነ እና 'sugar' የማይቆጠር ስም ስለሆነ የ 'much' Comparative ቅርጽ 'more' እንጠቀማለን።"
+      },
+      {
+        id: 27,
+        category: "many / much → more / most",
+        question: "Among all the farmers in the kebele, Ato Bekele harvested the ________ quintals of teff.",
+        options: { A: "more", B: "much", C: "most", D: "many" },
+        correct: "C",
+        en: "'Among all the farmers' indicates 3+ people, and 'the' signals a superlative. The superlative of 'many' (for countable 'quintals') is 'most'.",
+        am: "'Among all the farmers' (ከገበሬዎች ሁሉ መካከል) የሚለው ከብዙዎች መካከል መሆኑን ስለሚያሳይ እና 'the' ስላለ Superlative ቅርጽ የሆነውን 'most' እንመርጣለን።"
+      },
+      {
+        id: 28,
+        category: "many / much → more / most",
+        question: "You need ________ patience to learn a new language well than to memorize a single song.",
+        options: { A: "most", B: "many", C: "mucher", D: "more" },
+        correct: "D",
+        en: "Two activities (learning a language vs. memorizing a song) are compared using 'than'. The comparative of 'much' (for uncountable 'patience') is 'more'.",
+        am: "ሁለት ተግባራት (ቋንቋ መማር እና ዘፈን ማጥናት) በ 'than' እየተወዳደሩ ነው። የ 'much' Comparative ቅርጽ 'more' ነው ('mucher' አይባልም)።"
+      },
+      {
+        id: 29,
+        category: "many / much → more / most",
+        question: "Who collected the ________ firewood for the school camping trip?",
+        options: { A: "most", B: "more", C: "many", D: "much" },
+        correct: "A",
+        en: "The definite article 'the' before the blank asks which person out of everyone collected the highest quantity. The superlative of 'much' is 'most'.",
+        am: "ከባዶው ቦታ በፊት 'the' ስላለ ከሁሉም ሰው በላይ የሰበሰበውን ለመጠየቅ Superlative form የሆነውን 'most' እንጠቀማለን።"
+      },
+      {
+        id: 30,
+        category: "many / much → more / most",
+        question: "Addis Ababa has ________ skyscrapers today than it had twenty years ago.",
+        options: { A: "most", B: "more", C: "much", D: "manyer" },
+        correct: "B",
+        en: "Two time periods (today vs. twenty years ago) are compared using 'than'. The irregular comparative of 'many' is 'more' (never 'manyer').",
+        am: "ሁለት ጊዜያት (ዛሬ እና ከሃያ ዓመታት በፊት) በ 'than' እየተወዳደሩ ስለሆነ የ 'many' Comparative ቅርጽ 'more' ትክክል ነው ('manyer' ስህተት ነው)።"
+      },
+      {
+        id: 31,
+        category: "many / much → more / most",
+        question: "She spent the ________ time preparing her science project compared to everyone else.",
+        options: { A: "more", B: "many", C: "most", D: "much" },
+        correct: "C",
+        en: "Comparing her to 'everyone else' with the article 'the' requires the superlative degree. The superlative of 'much' (for 'time') is 'most'.",
+        am: "ከሌሎች ሁሉ ጋር በማነጻጸር 'the' ስለተጠቀመ Superlative form የሆነውን 'most' እንመርጣለን።"
+      },
+      {
+        id: 32,
+        category: "many / much → more / most",
+        question: "Planting trees brings ________ benefits to the environment than cutting them down.",
+        options: { A: "most", B: "much", C: "many", D: "more" },
+        correct: "D",
+        en: "Planting trees is compared to cutting them down (2 actions) using 'than'. The comparative of 'many' (for countable 'benefits') is 'more'.",
+        am: "ችግኝ መትከል እና ዛፍ መቁረጥ (ሁለት ተግባራት) በ 'than' እየተወዳደሩ ስለሆነ የ 'many' Comparative ቅርጽ 'more' ነው።"
+      },
+      {
+        id: 33,
+        category: "little → less / least",
+        question: "Please pour ________ water into the glass; it is almost overflowing.",
+        options: { A: "less", B: "least", C: "littler", D: "more little" },
+        correct: "A",
+        en: "We are comparing a smaller desired amount of water to the current excessive amount. For uncountable nouns like 'water', the irregular comparative of 'little' is 'less'.",
+        am: "አሁን ከተቀዳው ብዙ ውሃ ያነሰ መጠን እንዲቀዳ ስለሚፈለግ (ሁለት መጠኖችን ማነጻጸር) እና 'water' የማይቆጠር ስም ስለሆነ የ 'little' Comparative ቅርጽ 'less' እንጠቀማለን።"
+      },
+      {
+        id: 34,
+        category: "little → less / least",
+        question: "Of all the months in Addis Ababa, November usually has the ________ amount of rain.",
+        options: { A: "less", B: "least", C: "little", D: "littlest" },
+        correct: "B",
+        en: "'Of all the months' compares 12 months (3+ items), signaled by 'the'. The irregular superlative of 'little' (for uncountable quantity) is 'least'.",
+        am: "'Of all the months' (ከወራት ሁሉ) የሚለው ከ12 ወራት መካከል መሆኑን ስለሚያሳይ እና 'the' ስላለ የ 'little' Superlative ቅርጽ የሆነውን 'least' እንመርጣለን።"
+      },
+      {
+        id: 35,
+        category: "little → less / least",
+        question: "A bicycle uses ________ energy and causes no air pollution compared to a bus.",
+        options: { A: "least", B: "little", C: "less", D: "lesser" },
+        correct: "C",
+        en: "Two modes of transport (a bicycle vs. a bus) are compared ('compared to'). For uncountable 'energy', the comparative of 'little' is 'less'.",
+        am: "ሁለት መጓጓዣዎች (ብስክሌት እና አውቶቡስ) እየተወዳደሩ ስለሆነ እና 'energy' የማይቆጠር ስም ስለሆነ 'less' ትክክለኛው መልስ ነው።"
+      },
+      {
+        id: 36,
+        category: "little → less / least",
+        question: "That small plastic bottle holds the ________ milk of all the containers on the table.",
+        options: { A: "less", B: "little", C: "more little", D: "least" },
+        correct: "D",
+        en: "The small bottle is compared to 'all the containers on the table' (3+ items) with 'the'. The superlative of 'little' is 'least'.",
+        am: "ትንሹ ጠርሙስ በጠረጴዛው ላይ ካሉ ዕቃዎች ሁሉ (ከሦስት በላይ) ጋር ስለሚወዳደር እና 'the' ስላለ Superlative ቅርጽ የሆነውን 'least' እንጠቀማለን።"
+      },
+      {
+        id: 37,
+        category: "little → less / least",
+        question: "We have ________ time left before the bell rings, so let us finish the last two questions.",
+        options: { A: "less", B: "least", C: "littler", D: "most little" },
+        correct: "A",
+        en: "The remaining time now is compared to the time we had earlier in the exam (2 states). Thus, the comparative 'less' is required.",
+        am: "አሁን የቀረው ጊዜ ቀደም ብሎ ከነበረው ጊዜ ጋር (ሁለት ሁኔታዎች) ስለሚነጻጸር 'less' የሚለውን Comparative ቅርጽ እንመርጣለን።"
+      },
+      {
+        id: 38,
+        category: "little → less / least",
+        question: "Eating too much salt is unhealthy; doctors advise using ________ salt in daily meals.",
+        options: { A: "least", B: "less", C: "little", D: "littlest" },
+        correct: "B",
+        en: "Doctors compare using a reduced amount of salt to eating 'too much salt' (two quantities). The comparative of 'little' is 'less'.",
+        am: "ሐኪሞች የሚመክሩት አነስተኛ የጨው መጠን ቀደም ሲል ከተጠቀሰው 'too much salt' ጋር ስለሚነጻጸር 'less' ትክክለኛው መልስ ነው።"
+      },
+      {
+        id: 39,
+        category: "little → less / least",
+        question: "Out of the four boxes of chalk, the blue box had the ________ chalk inside.",
+        options: { A: "less", B: "little", C: "least", D: "more little" },
+        correct: "C",
+        en: "'Out of the four boxes' indicates a comparison among four items (3+), and 'the' precedes the blank. Therefore, the superlative 'least' is needed.",
+        am: "'Out of the four boxes' (ከአራቱ ሳጥኖች መካከል) የሚለው ከሦስት በላይ ነገሮችን ስለሚያሳይ እና 'the' ስላለ Superlative ቅርጽ የሆነውን 'least' እንጠቀማለን።"
+      },
+      {
+        id: 40,
+        category: "little → less / least",
+        question: "Watching television gives you ________ physical exercise than playing football outside.",
+        options: { A: "least", B: "littler", C: "little", D: "less" },
+        correct: "D",
+        en: "Two activities (watching TV vs. playing football) are compared using 'than'. The irregular comparative of 'little' is 'less'.",
+        am: "ሁለት ተግባራት (ቴሌቪዥን ማየት እና እግር ኳስ መጫወት) በ 'than' እየተወዳደሩ ስለሆነ 'less' ትክክለኛው Comparative ቅርጽ ነው።"
+      },
+      {
+        id: 41,
+        category: "far → farther / further",
+        question: "Bahir Dar is ________ from Addis Ababa than Adama is.",
+        options: { A: "farther", B: "farthest", C: "far", D: "more far" },
+        correct: "A",
+        en: "Two distances from Addis Ababa (Bahir Dar vs. Adama) are compared using 'than'. For physical distance, the comparative of 'far' is 'farther'.",
+        am: "የባህር ዳር እና የአዳማ ርቀት ከአዲስ አበባ (ሁለት ርቀቶች) በ 'than' እየተወዳደሩ ነው። ለአካላዊ ርቀት የ 'far' Comparative ቅርጽ 'farther' ነው።"
+      },
+      {
+        id: 42,
+        category: "far → farther / further",
+        question: "Which planet in our solar system is the ________ from the Sun?",
+        options: { A: "farther", B: "farthest", C: "far", D: "farest" },
+        correct: "B",
+        en: "All planets in our solar system (8 planets = 3+ items) are compared, signaled by 'the'. For physical distance, the superlative of 'far' is 'farthest' (spelled with 'th').",
+        am: "በሥርዓተ-ፀሐይ ውስጥ ካሉ ፕላኔቶች ሁሉ (ከሦስት በላይ) በጣም የራቀውን ለመጠየቅ እና 'the' ስላለ Superlative ቅርጽ የሆነውን 'farthest' እንመርጣለን።"
+      },
+      {
+        id: 43,
+        category: "far → farther / further",
+        question: "In the long-jump competition, Yonas jumped ________ than all the other boys.",
+        options: { A: "far", B: "farthest", C: "farther", D: "more far" },
+        correct: "C",
+        en: "The comparative word 'than' is present, comparing Yonas’s jump distance to the other boys’ jumps. Thus, 'farther' is required.",
+        am: "'than' የሚል የማወዳደሪያ ቃል ስላለ እና የዝላይ ርቀትን ስለሚገልጽ የ 'far' Comparative ቅርጽ የሆነውን 'farther' እንጠቀማለን።"
+      },
+      {
+        id: 44,
+        category: "far → farther / further",
+        question: "If you need ________ information about the school trip, please ask the director.",
+        options: { A: "farthest", B: "far", C: "farest", D: "further" },
+        correct: "D",
+        en: "When 'far' means 'additional' or 'more in degree' (not physical distance), we use 'further' (e.g., 'further information').",
+        am: "አካላዊ ርቀትን ሳይሆን 'ተጨማሪ' (additional) የሚል ትርጉም ሲኖረው 'further' እንጠቀማለን (ለምሳሌ 'further information' - ተጨማሪ መረጃ)።"
+      },
+      {
+        id: 45,
+        category: "far → farther / further",
+        question: "Moyale is one of the ________ towns to the south of Addis Ababa.",
+        options: { A: "farthest", B: "farther", C: "far", D: "more far" },
+        correct: "A",
+        en: "The structure 'one of the + superlative' requires the superlative form for physical distance, which is 'farthest'.",
+        am: "'one of the...' ከሚለው ሐረግ ቀጥሎ Superlative form ስለሚመጣ ለአካላዊ ርቀት የ 'far' Superlative ቅርጽ የሆነውን 'farthest' እንጠቀማለን።"
+      },
+      {
+        id: 46,
+        category: "far → farther / further",
+        question: "Can you throw the ball ________ than the white line on the field?",
+        options: { A: "farthest", B: "farther", C: "far", D: "farest" },
+        correct: "B",
+        en: "Throwing distance is compared against the white line using 'than'. The comparative form for physical distance is 'farther'.",
+        am: "ኳሱ የሚወረወርበት ርቀት በሜዳው ላይ ካለው ነጭ መስመር ጋር በ 'than' ስለሚወዳደር 'farther' ትክክለኛው መልስ ነው።"
+      },
+      {
+        id: 47,
+        category: "far → farther / further",
+        question: "Let us discuss this topic ________ during tomorrow’s English lesson.",
+        options: { A: "farthest", B: "far", C: "further", D: "farest" },
+        correct: "C",
+        en: "Here, 'further' means 'to a greater extent or in more detail' (figurative distance, not physical miles/meters).",
+        am: "እዚህ ላይ 'በጥልቀት ወይም በተጨማሪ ሁኔታ' (in more detail) ለማለት ስለተፈለገ 'further' የሚለውን ቃል እንጠቀማለን።"
+      },
+      {
+        id: 48,
+        category: "far → farther / further",
+        question: "Among all the hikers, Aster walked the ________ up Mount Entoto without resting.",
+        options: { A: "farther", B: "far", C: "more far", D: "farthest" },
+        correct: "D",
+        en: "'Among all the hikers' (3+ people) and 'the' require the superlative form for physical distance: 'farthest'.",
+        am: "'Among all the hikers' (ከተጓዦች ሁሉ መካከል) የሚለው ከብዙዎች መካከል መሆኑን ስለሚያሳይ እና 'the' ስላለ 'farthest' ትክክለኛው መልስ ነው።"
+      },
+      {
+        id: 49,
+        category: "old → older / elder",
+        question: "My ________ sister is a nurse at Black Lion Hospital in Addis Ababa.",
+        options: { A: "elder", B: "eldest", C: "more old", D: "older than" },
+        correct: "A",
+        en: "When describing family members directly before a noun without 'than', 'elder' is used to show seniority within a family (e.g., 'my elder sister').",
+        am: "በቤተሰብ ውስጥ ያለን የዕድሜ ታላቅነት ከስም በፊት (ያለ 'than') ለመግለጽ 'elder' እንጠቀማለን (ለምሳሌ 'my elder sister' - ታላቅ እህቴ)።"
+      },
+      {
+        id: 50,
+        category: "old → older / elder",
+        question: "Lalibela’s rock-hewn churches are among the ________ historical monuments in Ethiopia.",
+        options: { A: "older", B: "oldest", C: "elder", D: "more old" },
+        correct: "B",
+        en: "'Among the...' compares Lalibela’s churches with all historical monuments in Ethiopia (3+ items). Note that 'elder/eldest' is only for people, so 'oldest' is used for things/monuments.",
+        am: "ቅርሶችን እና ነገሮችን (ሰዎች ያልሆኑ) ከብዙዎች መካከል ለማወዳደር እና 'the' ስላለ 'oldest' እንጠቀማለን ('elder/eldest' ለሰዎች ብቻ ነው የሚያገለግለው)።"
+      },
+      {
+        id: 51,
+        category: "late → later / latest",
+        question: "Chaltu arrived at school ________ than her classmates because the bus broke down.",
+        options: { A: "latest", B: "late", C: "later", D: "more late" },
+        correct: "C",
+        en: "Chaltu’s arrival time is compared to her classmates’ arrival time using 'than'. The comparative adverb of 'late' is 'later'.",
+        am: "የጫልቱ የመድረሻ ሰዓት ከክፍል ጓደኞቿ ጋር በ 'than' እየተወዳደረ ስለሆነ የ 'late' Comparative ቅርጽ የሆነውን 'later' እንጠቀማለን።"
+      },
+      {
+        id: 52,
+        category: "late → later / latest",
+        question: "Have you heard the ________ news about the Grand Ethiopian Renaissance Dam?",
+        options: { A: "later", B: "latter", C: "late", D: "latest" },
+        correct: "D",
+        en: "Preceded by 'the', 'latest' means 'most recent' in time (e.g., 'the latest news').",
+        am: "ከ 'the' ቀጥሎ 'በጣም የቅርብ ጊዜ' (most recent) የሚል ትርጉም ለመስጠት 'latest' እንጠቀማለን (ለምሳሌ 'the latest news' - የቅርብ ጊዜ ዜና)።"
+      },
+      {
+        id: 53,
+        category: "old → older / elder",
+        question: "Ato Lemma is the ________ member of our neighborhood committee; he is 85 years old.",
+        options: { A: "oldest", B: "older", C: "elder", D: "most old" },
+        correct: "A",
+        en: "Comparing Ato Lemma to all members of the neighborhood committee (non-family group of 3+ people) with 'the' requires the superlative 'oldest'.",
+        am: "አቶ ለማን ከቤተሰብ ውጭ ካሉ የሰፈር ኮሚቴ አባላት ሁሉ (ከሦስት በላይ) ጋር ለማወዳደር እና 'the' ስላለ 'oldest' እንጠቀማለን።"
+      },
+      {
+        id: 54,
+        category: "good / well → better / best",
+        question: "Good manners are ________ than expensive clothes when you meet new people.",
+        options: { A: "best", B: "better", C: "good", D: "well" },
+        correct: "B",
+        en: "Two things (good manners vs. expensive clothes) are compared using 'than'. The irregular comparative of 'good' is 'better'.",
+        am: "መልካም ሥነ-ምግባር እና ውድ ልብሶች (ሁለት ነገሮች) በ 'than' እየተወዳደሩ ስለሆነ 'better' ትክክለኛው መልስ ነው።"
+      },
+      {
+        id: 55,
+        category: "good / well → better / best",
+        question: "Tigist sings ________ in the choir, so the teacher chose her for the solo part.",
+        options: { A: "better", B: "well", C: "best", D: "good" },
+        correct: "C",
+        en: "Among all the singers in the choir (3+ people), Tigist sings at the highest level, earning the solo part. Thus, the superlative adverb 'best' is used.",
+        am: "በመዘምራን ቡድኑ ውስጥ ካሉ ዘማሪዎች ሁሉ (ከሦስት በላይ) በላቀ ሁኔታ ስለምትዘምር Superlative ቅርጽ የሆነውን 'best' እንመርጣለን።"
+      },
+      {
+        id: 56,
+        category: "bad / badly → worse / worst",
+        question: "Flooding in low-lying areas causes the ________ damage when drainage canals are blocked.",
+        options: { A: "worse", B: "badly", C: "bad", D: "worst" },
+        correct: "D",
+        en: "Preceded by 'the', this describes the most severe level of damage possible. The superlative adjective of 'bad' is 'worst'.",
+        am: "ከ 'the' ቀጥሎ ከሁሉም የከፋውን ጉዳት ለመግለጽ የ 'bad' Superlative ቅርጽ የሆነውን 'worst' እንጠቀማለን።"
+      },
+      {
+        id: 57,
+        category: "little → less / least",
+        question: "A camel can survive with ________ water in the desert than a horse can.",
+        options: { A: "less", B: "least", C: "little", D: "littler" },
+        correct: "A",
+        en: "Two animals (a camel vs. a horse) are compared using 'than'. For uncountable 'water', the irregular comparative of 'little' is 'less'.",
+        am: "ሁለት እንስሳት (ግመል እና ፈረስ) በ 'than' እየተወዳደሩ ነው። ለማይቆጠር ስም (water) የ 'little' Comparative ቅርጽ 'less' ነው።"
+      },
+      {
+        id: 58,
+        category: "many / much → more / most",
+        question: "Lake Tana has ________ islands than Lake Ziway.",
+        options: { A: "most", B: "more", C: "much", D: "many" },
+        correct: "B",
+        en: "Two lakes (Lake Tana vs. Lake Ziway) are compared using 'than'. The comparative of 'many' (for countable 'islands') is 'more'.",
+        am: "ሁለት ሐይቆች (ጣና ሐይቅ እና ዝዋይ ሐይቅ) በ 'than' እየተወዳደሩ ስለሆነ የ 'many' Comparative ቅርጽ 'more' እንጠቀማለን።"
+      },
+      {
+        id: 59,
+        category: "many / much → more / most",
+        question: "Of the three routes to Gondar, the mountain road takes the ________ time to travel.",
+        options: { A: "more", B: "many", C: "most", D: "much" },
+        correct: "C",
+        en: "'Of the three routes' compares three options (3+), and 'the' precedes the blank. The superlative of 'much' (for uncountable 'time') is 'most'.",
+        am: "'Of the three routes' (ከሦስቱ መንገዶች መካከል) የሚለው ሦስት ነገሮችን ስለሚያሳይ እና 'the' ስላለ Superlative ቅርጽ የሆነውን 'most' እንመርጣለን።"
+      },
+      {
+        id: 60,
+        category: "good / well → better / best",
+        question: "You did ________ on this test than last week because you revised your irregular forms!",
+        options: { A: "good", B: "best", C: "well", D: "better" },
+        correct: "D",
+        en: "Your performance on this test is compared to last week’s test (2 items) using 'than'. The irregular comparative adverb of 'well' is 'better'.",
+        am: "የዚህ ሳምንት የፈተና ውጤትህ ካለፈው ሳምንት ጋር (ሁለት ፈተናዎች) በ 'than' እየተወዳደረ ስለሆነ የ 'well' Comparative ቅርጽ 'better' ትክክለኛው መልስ ነው።"
+      }
+    ];
+
+    // ==================== APPLICATION STATE ====================
+    let state = {
+      studentName: "",
+      studentId: "",
+      currentIndex: 0,
+      userAnswers: {}, // { questionId: "A" | "B" | "C" | "D" }
+      isSubmitted: false,
+      narratorEnabled: true,
+      britishVoice: null
+    };
+
+    const STORAGE_KEY = "grade6_irregular_quiz_submissions_v1";
+
+    // ==================== BRITISH FEMALE NARRATOR SETUP ====================
+    function initVoices() {
+      if (!("speechSynthesis" in window)) return;
+      const voices = window.speechSynthesis.getVoices();
+      if (!voices.length) return;
+
+      // Prioritize British English female voices (en-GB)
+      const preferredNames = [
+        "Google UK English Female",
+        "Microsoft Libby Online (Natural) - English (United Kingdom)",
+        "Microsoft Sonia Online (Natural) - English (United Kingdom)",
+        "Microsoft Hazel - English (United Kingdom)",
+        "Hazel",
+        "Kate",
+        "Serena",
+        "Victoria",
+        "Fiona"
+      ];
+
+      for (const name of preferredNames) {
+        const found = voices.find(v => v.name.includes(name));
+        if (found) {
+          state.britishVoice = found;
+          return;
+        }
+      }
+
+      // Fallback: Any en-GB voice that isn't explicitly male
+      const gbVoices = voices.filter(v => v.lang && (v.lang.includes("en-GB") || v.lang.includes("en_GB")));
+      const femaleGb = gbVoices.find(v => !/male|daniel|ryan|george|arthur|oliver/i.test(v.name));
+      state.britishVoice = femaleGb || gbVoices[0] || voices.find(v => v.lang && v.lang.startsWith("en")) || null;
+    }
+
+    if ("speechSynthesis" in window) {
+      initVoices();
+      window.speechSynthesis.onvoiceschanged = initVoices;
+    }
+
+    function speakText(text, triggerBtnId = null) {
+      if (!state.narratorEnabled || !("speechSynthesis" in window)) return;
+      window.speechSynthesis.cancel();
+
+      const utterance = new SpeechSynthesisUtterance(text);
+      if (state.britishVoice) {
+        utterance.voice = state.britishVoice;
+      }
+      utterance.lang = "en-GB";
+      utterance.rate = 0.96; // Clear instructional pacing
+      utterance.pitch = 1.05;
+
+      const btn = triggerBtnId ? document.getElementById(triggerBtnId) : null;
+      if (btn) btn.classList.add("speaking-ring");
+
+      utterance.onend = () => {
+        if (btn) btn.classList.remove("speaking-ring");
+      };
+      utterance.onerror = () => {
+        if (btn) btn.classList.remove("speaking-ring");
+      };
+
+      window.speechSynthesis.speak(utterance);
+    }
+
+    function toggleNarrator() {
+      state.narratorEnabled = !state.narratorEnabled;
+      const statusText = document.getElementById("narratorStatusText");
+      const icon = document.getElementById("narratorIcon");
+      if (state.narratorEnabled) {
+        statusText.textContent = "British Narrator: ON";
+        icon.textContent = "🔊";
+        speakText("British voice narrator is now active.");
+      } else {
+        statusText.textContent = "British Narrator: OFF";
+        icon.textContent = "🔇";
+        if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+      }
+    }
+
+    function speakCurrentQuestion() {
+      const q = QUIZ_DATA[state.currentIndex];
+      const spokenSentence = q.question.replace(/_{3,}/g, "blank");
+      const fullPrompt = `Question ${q.id}. ${spokenSentence}. Option A: ${q.options.A}. Option B: ${q.options.B}. Option C: ${q.options.C}. Option D: ${q.options.D}.`;
+      speakText(fullPrompt, "readQuestionBtn");
+    }
+
+    function speakExplanation() {
+      const q = QUIZ_DATA[state.currentIndex];
+      const correctWord = q.options[q.correct];
+      const fullText = `The correct answer is ${q.correct}, ${correctWord}. ${q.en}`;
+      speakText(fullText);
+    }
+
+    // ==================== QUIZ INITIALIZATION & FLOW ====================
+    function startQuiz() {
+      const nameVal = document.getElementById("studentNameInput").value.trim();
+      const idVal = document.getElementById("studentIdInput").value.trim();
+      const errEl = document.getElementById("idValidationError");
+
+      if (!nameVal || !idVal) {
+        errEl.classList.remove("hidden");
+        return;
+      }
+
+      errEl.classList.add("hidden");
+      state.studentName = nameVal;
+      state.studentId = idVal;
+      state.currentIndex = 0;
+      state.userAnswers = {};
+      state.isSubmitted = false;
+
+      document.getElementById("displayStudentName").textContent = state.studentName;
+      document.getElementById("displayStudentId").textContent = state.studentId;
+
+      document.getElementById("welcomeScreen").classList.add("hidden");
+      document.getElementById("resultsScreen").classList.add("hidden");
+      document.getElementById("quizScreen").classList.remove("hidden");
+
+      buildQuestionMap();
+      renderQuestion();
+      updateProgressStats();
+
+      speakText(`Welcome ${state.studentName}. Let us begin your Grade 6 English assessment.`);
+    }
+
+    function buildQuestionMap() {
+      const grid = document.getElementById("questionMapGrid");
+      grid.innerHTML = "";
+      QUIZ_DATA.forEach((item, idx) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.id = `map-btn-${idx}`;
+        btn.textContent = item.id;
+        btn.onclick = () => {
+          state.currentIndex = idx;
+          renderQuestion();
+        };
+        grid.appendChild(btn);
+      });
+    }
+
+    function updateQuestionMapStyles() {
+      QUIZ_DATA.forEach((item, idx) => {
+        const btn = document.getElementById(`map-btn-${idx}`);
+        if (!btn) return;
+
+        const userChoice = state.userAnswers[item.id];
+        const isCurrent = idx === state.currentIndex;
+
+        let baseClasses = "h-9 rounded-lg text-xs font-bold transition flex items-center justify-center border ";
+
+        if (isCurrent) {
+          baseClasses += "bg-indigo-600 text-white border-indigo-700 ring-2 ring-indigo-300 scale-105 ";
+        } else if (userChoice) {
+          if (userChoice === item.correct) {
+            baseClasses += "bg-emerald-500 text-white border-emerald-600 hover:bg-emerald-600 ";
+          } else {
+            baseClasses += "bg-rose-500 text-white border-rose-600 hover:bg-rose-600 ";
+          }
+        } else {
+          baseClasses += "bg-slate-100 text-slate-700 border-slate-200 hover:bg-slate-200 ";
+        }
+
+        btn.className = baseClasses;
+      });
+    }
+
+    function renderQuestion() {
+      const q = QUIZ_DATA[state.currentIndex];
+      const userChoice = state.userAnswers[q.id];
+      const isAnswered = Boolean(userChoice);
+
+      document.getElementById("questionBadge").textContent = `Question ${q.id} of ${QUIZ_DATA.length}`;
+      document.getElementById("questionCategoryTag").textContent = q.category;
+
+      // Format sentence blank nicely; if answered, show filled blank preview
+      let formattedSentence = q.question;
+      if (isAnswered) {
+        const chosenText = q.options[q.correct];
+        formattedSentence = q.question.replace(
+          /_{3,}/g,
+          `<span class="inline-block px-3 py-0.5 mx-1 rounded-lg bg-indigo-100 text-indigo-800 border-b-2 border-indigo-600 font-extrabold">${chosenText}</span>`
+        );
+      } else {
+        formattedSentence = q.question.replace(
+          /_{3,}/g,
+          `<span class="inline-block w-28 border-b-2 border-dashed border-slate-400 mx-1"></span>`
+        );
+      }
+      document.getElementById("questionText").innerHTML = formattedSentence;
+
+      // Render Option Buttons (Clickable & Irreversible once selected)
+      const optionsContainer = document.getElementById("optionsContainer");
+      optionsContainer.innerHTML = "";
+
+      ["A", "B", "C", "D"].forEach(letter => {
+        const optionText = q.options[letter];
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.disabled = isAnswered; // IRREVERSIBLE LOCK once answered!
+
+        let btnClasses = "group w-full text-left p-4 rounded-2xl border-2 transition-all flex items-center justify-between gap-3 ";
+        let badgeClasses = "w-9 h-9 rounded-xl flex items-center justify-center font-extrabold text-sm shrink-0 transition ";
+        let statusBadgeHTML = "";
+
+        if (!isAnswered) {
+          btnClasses += "bg-white border-slate-200 hover:border-indigo-500 hover:bg-indigo-50/40 cursor-pointer shadow-sm hover:shadow ";
+          badgeClasses += "bg-slate-100 text-slate-700 group-hover:bg-indigo-600 group-hover:text-white ";
+        } else {
+          // Locked state: highlight correct answer and user's wrong choice if applicable
+          btnClasses += "cursor-not-allowed ";
+          if (letter === q.correct) {
+            btnClasses += "bg-emerald-50 border-emerald-500 text-emerald-950 shadow-sm ";
+            badgeClasses += "bg-emerald-600 text-white ";
+            statusBadgeHTML = `<span class="px-2.5 py-1 rounded-full bg-emerald-600 text-white text-[11px] font-bold">✓ Correct Answer</span>`;
+          } else if (letter === userChoice && userChoice !== q.correct) {
+            btnClasses += "bg-rose-50 border-rose-500 text-rose-950 ";
+            badgeClasses += "bg-rose-600 text-white ";
+            statusBadgeHTML = `<span class="px-2.5 py-1 rounded-full bg-rose-600 text-white text-[11px] font-bold">✕ Your Choice</span>`;
+          } else {
+            btnClasses += "bg-slate-50/70 border-slate-200 text-slate-400 opacity-70 ";
+            badgeClasses += "bg-slate-200 text-slate-500 ";
+          }
+        }
+
+        btn.className = btnClasses;
+        btn.innerHTML = `
+          <div class="flex items-center gap-3.5">
+            <span class="${badgeClasses}">${letter}</span>
+            <span class="font-bold text-base sm:text-lg">${optionText}</span>
+          </div>
+          ${statusBadgeHTML}
+        `;
+
+        if (!isAnswered) {
+          btn.onclick = () => selectOption(letter);
+        }
+
+        optionsContainer.appendChild(btn);
+      });
+
+      // Render Instant Feedback & Bilingual Explanation if answered
+      const feedbackBox = document.getElementById("feedbackBox");
+      if (isAnswered) {
+        feedbackBox.classList.remove("hidden");
+        const isCorrect = userChoice === q.correct;
+        const banner = document.getElementById("feedbackBanner");
+
+        if (isCorrect) {
+          feedbackBox.className = "rounded-2xl border-2 border-emerald-300 bg-emerald-50/80 p-5 sm:p-6 space-y-4";
+          banner.className = "flex items-center gap-2.5 font-extrabold text-base sm:text-lg text-emerald-800";
+          banner.innerHTML = `<span>🎉 Excellent! "${q.options[q.correct]}" is Correct! (Answer Locked)</span>`;
+        } else {
+          feedbackBox.className = "rounded-2xl border-2 border-rose-300 bg-rose-50/80 p-5 sm:p-6 space-y-4";
+          banner.className = "flex items-center gap-2.5 font-extrabold text-base sm:text-lg text-rose-800";
+          banner.innerHTML = `<span>❌ Incorrect. You selected "${q.options[userChoice]}". The correct answer is "${q.options[q.correct]}". (Answer Locked)</span>`;
+        }
+
+        document.getElementById("englishExplanationText").textContent = q.en;
+        document.getElementById("amharicExplanationText").textContent = q.am;
+      } else {
+        feedbackBox.classList.add("hidden");
+      }
+
+      // Update Navigation Buttons
+      document.getElementById("prevBtn").disabled = state.currentIndex === 0;
+      const isLast = state.currentIndex === QUIZ_DATA.length - 1;
+      document.getElementById("nextBtn").classList.toggle("hidden", isLast);
+      document.getElementById("skipBtn").classList.toggle("hidden", isLast);
+
+      updateQuestionMapStyles();
+    }
+
+    function selectOption(chosenLetter) {
+      const q = QUIZ_DATA[state.currentIndex];
+      // Prevent re-answering (irreversible)
+      if (state.userAnswers[q.id]) return;
+
+      state.userAnswers[q.id] = chosenLetter;
+      renderQuestion();
+      updateProgressStats();
+
+      // Narrator instant feedback
+      const isCorrect = chosenLetter === q.correct;
+      const correctWord = q.options[q.correct];
+      if (isCorrect) {
+        speakText(`Correct! ${correctWord} is the right answer.`);
+      } else {
+        speakText(`Incorrect. The correct answer is ${q.correct}, ${correctWord}.`);
+      }
+    }
+
+    function updateProgressStats() {
+      const answeredCount = Object.keys(state.userAnswers).length;
+      let score = 0;
+      QUIZ_DATA.forEach(q => {
+        if (state.userAnswers[q.id] === q.correct) score++;
+      });
+
+      const pct = Math.round((answeredCount / QUIZ_DATA.length) * 100);
+      document.getElementById("liveScoreDisplay").textContent = score;
+      document.getElementById("answeredCountDisplay").textContent = answeredCount;
+      document.getElementById("progressPercentDisplay").textContent = `${pct}%`;
+      document.getElementById("progressBarFill").style.width = `${pct}%`;
+    }
+
+    function prevQuestion() {
+      if (state.currentIndex > 0) {
+        state.currentIndex--;
+        renderQuestion();
+      }
+    }
+
+    function nextQuestion() {
+      if (state.currentIndex < QUIZ_DATA.length - 1) {
+        state.currentIndex++;
+        renderQuestion();
+      }
+    }
+
+    function skipQuestion() {
+      // Jump to the next unanswered question after current index, or simply next question
+      for (let i = state.currentIndex + 1; i < QUIZ_DATA.length; i++) {
+        if (!state.userAnswers[QUIZ_DATA[i].id]) {
+          state.currentIndex = i;
+          renderQuestion();
+          return;
+        }
+      }
+      nextQuestion();
+    }
+
+    function jumpToFirstUnanswered() {
+      const firstUnansweredIdx = QUIZ_DATA.findIndex(q => !state.userAnswers[q.id]);
+      if (firstUnansweredIdx !== -1) {
+        state.currentIndex = firstUnansweredIdx;
+        renderQuestion();
+      }
+    }
+
+    // ==================== SUBMISSION & AUTO-GRADING ====================
+    function attemptSubmitQuiz() {
+      const answeredCount = Object.keys(state.userAnswers).length;
+      const remaining = QUIZ_DATA.length - answeredCount;
+      if (remaining > 0) {
+        document.getElementById("incompleteModalText").textContent =
+          `You have answered ${answeredCount} out of 60 questions (${remaining} remaining). Unanswered questions will be marked as 0. Do you want to return and finish or submit now?`;
+        document.getElementById("incompleteModal").classList.remove("hidden");
+      } else {
+        finalizeSubmission();
+      }
+    }
+
+    function closeIncompleteModal() {
+      document.getElementById("incompleteModal").classList.add("hidden");
+    }
+
+    function finalizeSubmission() {
+      closeIncompleteModal();
+      state.isSubmitted = true;
+      if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+
+      let score = 0;
+      QUIZ_DATA.forEach(q => {
+        if (state.userAnswers[q.id] === q.correct) score++;
+      });
+
+      const percentage = Math.round((score / QUIZ_DATA.length) * 100);
+      let gradeLabel = "Needs Practice";
+      if (percentage >= 90) gradeLabel = "A+ (Excellent)";
+      else if (percentage >= 80) gradeLabel = "A (Very Good)";
+      else if (percentage >= 70) gradeLabel = "B (Good)";
+      else if (percentage >= 60) gradeLabel = "C (Satisfactory)";
+      else if (percentage >= 50) gradeLabel = "D (Pass)";
+
+      const timestamp = new Date().toLocaleString();
+
+      // Save to Teacher Dashboard LocalStorage
+      saveStudentSubmission({
+        name: state.studentName,
+        id: state.studentId,
+        score: score,
+        total: QUIZ_DATA.length,
+        percentage: percentage,
+        grade: gradeLabel,
+        timestamp: timestamp,
+        answers: { ...state.userAnswers }
+      });
+
+      // Populate Results View
+      document.getElementById("resultStudentName").textContent = state.studentName;
+      document.getElementById("resultStudentId").textContent = state.studentId;
+      document.getElementById("resultDate").textContent = timestamp;
+      document.getElementById("finalScoreFraction").textContent = `${score}/${QUIZ_DATA.length}`;
+      document.getElementById("finalPercentage").textContent = `${percentage}%`;
+      document.getElementById("finalGradeLetter").textContent = gradeLabel.split(" ")[0];
+
+      document.getElementById("quizScreen").classList.add("hidden");
+      document.getElementById("resultsScreen").classList.remove("hidden");
+
+      renderReviewList("all");
+      speakText(`Assessment submitted! ${state.studentName}, you scored ${score} out of 60, which is ${percentage} percent.`);
+    }
+
+    function renderReviewList(filterMode) {
+      const container = document.getElementById("reviewListContainer");
+      container.innerHTML = "";
+
+      QUIZ_DATA.forEach(q => {
+        const userAns = state.userAnswers[q.id];
+        const isCorrect = userAns === q.correct;
+
+        if (filterMode === "incorrect" && isCorrect) return;
+
+        const card = document.createElement("div");
+        card.className = `p-4 rounded-2xl border ${isCorrect ? "bg-emerald-50/40 border-emerald-200" : "bg-rose-50/50 border-rose-200"} space-y-2`;
+
+        const userText = userAns ? `${userAns}. ${q.options[userAns]}` : "Not Answered";
+        const correctText = `${q.correct}. ${q.options[q.correct]}`;
+
+        card.innerHTML = `
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span class="text-xs font-extrabold px-2.5 py-0.5 rounded-full ${isCorrect ? "bg-emerald-600 text-white" : "bg-rose-600 text-white"}">
+              Q${q.id} • ${isCorrect ? "Correct" : "Incorrect"}
+            </span>
+            <span class="text-xs text-slate-500 font-medium">${q.category}</span>
+          </div>
+          <p class="font-bold text-slate-900 text-sm">${q.question}</p>
+          <div class="flex flex-wrap gap-4 text-xs font-semibold">
+            <span class="${isCorrect ? "text-emerald-700" : "text-rose-700"}">Your Answer: ${userText}</span>
+            <span class="text-emerald-800">Correct Answer: ${correctText}</span>
+          </div>
+          <div class="text-xs text-slate-700 bg-white p-3 rounded-xl border border-slate-200/80 space-y-1.5">
+            <p><strong class="text-indigo-700">EN:</strong> ${q.en}</p>
+            <p class="ethiopic"><strong class="text-emerald-700">አማርኛ:</strong> ${q.am}</p>
+          </div>
+        `;
+        container.appendChild(card);
+      });
+    }
+
+    function filterReview(mode) {
+      renderReviewList(mode);
+    }
+
+    // ==================== EMAIL & CLIPBOARD REPORT ====================
+    function buildEmailReportBody() {
+      let score = 0;
+      const missedItems = [];
+      QUIZ_DATA.forEach(q => {
+        if (state.userAnswers[q.id] === q.correct) {
+          score++;
+        } else {
+          const chosen = state.userAnswers[q.id] ? `${state.userAnswers[q.id]} (${q.options[state.userAnswers[q.id]]})` : "Skipped";
+          missedItems.push(`Q${q.id}: Chosen=${chosen} | Correct=${q.correct} (${q.options[q.correct]})`);
+        }
+      });
+
+      const pct = Math.round((score / QUIZ_DATA.length) * 100);
+      return [
+        "GRADE 6 ENGLISH ASSESSMENT REPORT",
+        "Topic: Comparative & Superlative Degrees of Irregular Adjectives and Adverbs",
+        "--------------------------------------------------",
+        `Student Full Name: ${state.studentName}`,
+        `Student ID Number: ${state.studentId}`,
+        `Final Score: ${score} / ${QUIZ_DATA.length} (${pct}%)`,
+        `Date Submitted: ${new Date().toLocaleString()}`,
+        "--------------------------------------------------",
+        missedItems.length > 0
+          ? `Missed Questions (${missedItems.length}):\n` + missedItems.join("\n")
+          : "Perfect Score! No missed questions."
+      ].join("\n");
+    }
+
+    function sendResultsViaEmail() {
+      const recipient = "mesayferedegn2@gmail.com";
+      const subject = encodeURIComponent(`Grade 6 English Quiz Result - ${state.studentName} (ID: ${state.studentId})`);
+      const body = encodeURIComponent(buildEmailReportBody());
+      window.location.href = `mailto:${recipient}?subject=${subject}&body=${body}`;
+    }
+
+    function copyReportToClipboard() {
+      const text = buildEmailReportBody();
+      navigator.clipboard.writeText(text).then(() => {
+        const lbl = document.getElementById("copyBtnLabel");
+        lbl.textContent = "Copied!";
+        setTimeout(() => { lbl.textContent = "Copy Report"; }, 2500);
+      });
+    }
+
+    // ==================== TEACHER DASHBOARD & STORAGE ====================
+    function getStoredSubmissions() {
+      try {
+        return JSON.parse(localStorage.getItem(STORAGE_KEY)) || [];
+      } catch {
+        return [];
+      }
+    }
+
+    function saveStudentSubmission(record) {
+      const existing = getStoredSubmissions();
+      existing.unshift(record);
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(existing));
+    }
+
+    function openTeacherDashboard() {
+      const records = getStoredSubmissions();
+      document.getElementById("dashTotalStudents").textContent = records.length;
+
+      if (records.length > 0) {
+        const avg = Math.round(records.reduce((acc, r) => acc + r.percentage, 0) / records.length);
+        const maxScore = Math.max(...records.map(r => r.score));
+        document.getElementById("dashAverageScore").textContent = `${avg}%`;
+        document.getElementById("dashHighestScore").textContent = `${maxScore} / 60`;
+      } else {
+        document.getElementById("dashAverageScore").textContent = "0%";
+        document.getElementById("dashHighestScore").textContent = "0 / 60";
+      }
+
+      const tbody = document.getElementById("teacherTableBody");
+      tbody.innerHTML = "";
+
+      if (records.length === 0) {
+        tbody.innerHTML = `
+          <tr>
+            <td colspan="6" class="py-8 text-center text-slate-400 text-sm">
+              No student assessments have been submitted yet on this browser.
+            </td>
+          </tr>
+        `;
+      } else {
+        records.forEach((rec, index) => {
+          const tr = document.createElement("tr");
+          tr.className = "hover:bg-slate-50";
+          tr.innerHTML = `
+            <td class="py-3 px-4 font-bold text-slate-900">${rec.name}</td>
+            <td class="py-3 px-4 font-mono text-xs text-slate-600">${rec.id}</td>
+            <td class="py-3 px-4 font-extrabold text-indigo-700">${rec.score} / ${rec.total}</td>
+            <td class="py-3 px-4">
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-bold ${rec.percentage >= 70 ? "bg-emerald-100 text-emerald-800" : "bg-amber-100 text-amber-800"}">
+                ${rec.percentage}%
+              </span>
+            </td>
+            <td class="py-3 px-4 text-xs text-slate-500">${rec.timestamp}</td>
+            <td class="py-3 px-4 text-right">
+              <button type="button" onclick="emailSingleRecord(${index})"
+                class="px-3 py-1 rounded-lg bg-indigo-50 hover:bg-indigo-100 text-indigo-700 text-xs font-bold">
+                Email Result
+              </button>
+            </td>
+          `;
+          tbody.appendChild(tr);
+        });
+      }
+
+      document.getElementById("teacherDashboardModal").classList.remove("hidden");
+    }
+
+    function closeTeacherDashboard() {
+      document.getElementById("teacherDashboardModal").classList.add("hidden");
+    }
+
+    function emailSingleRecord(index) {
+      const rec = getStoredSubmissions()[index];
+      if (!rec) return;
+      const recipient = "mesayferedegn2@gmail.com";
+      const subject = encodeURIComponent(`Grade 6 English Quiz Result - ${rec.name} (ID: ${rec.id})`);
+      const body = encodeURIComponent(
+        `Student Name: ${rec.name}\nStudent ID: ${rec.id}\nScore: ${rec.score}/${rec.total} (${rec.percentage}%)\nGrade: ${rec.grade}\nSubmitted: ${rec.timestamp}`
+      );
+      window.location.href = `mailto:${recipient}?subject=${subject}&body=${body}`;
+    }
+
+    function exportCSV() {
+      const records = getStoredSubmissions();
+      if (!records.length) return;
+      const headers = ["Student Name", "Student ID", "Score", "Total", "Percentage", "Grade", "Timestamp"];
+      const rows = records.map(r => [
+        `"${r.name.replace(/"/g, '""')}"`,
+        `"${r.id.replace(/"/g, '""')}"`,
+        r.score,
+        r.total,
+        `${r.percentage}%`,
+        `"${r.grade}"`,
+        `"${r.timestamp}"`
+      ]);
+      const csvContent = "data:text/csv;charset=utf-8," + [headers.join(","), ...rows.map(e => e.join(","))].join("\n");
+      const encodedUri = encodeURI(csvContent);
+      const link = document.createElement("a");
+      link.setAttribute("href", encodedUri);
+      link.setAttribute("download", "Grade6_Irregular_Comparatives_Results.csv");
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+    }
+
+    function resetForNewStudent() {
+      document.getElementById("studentNameInput").value = "";
+      document.getElementById("studentIdInput").value = "";
+      document.getElementById("resultsScreen").classList.add("hidden");
+      document.getElementById("quizScreen").classList.add("hidden");
+      document.getElementById("welcomeScreen").classList.remove("hidden");
+    }
+  </script>
+</body>
+</html>
